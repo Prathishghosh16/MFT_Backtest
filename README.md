@@ -4,7 +4,7 @@ A modular, event-driven backtesting engine written in Python to evaluate intrada
 
 ---
 
-## 🛠️ Project Structure
+## Project Structure
 
 ```
 mft/
@@ -25,10 +25,11 @@ mft/
 ├── USAGE.md                  # CLI and GUI command reference
 └── README.md                 # This file
 ```
+Please add the allData Folder as shown in the above Directory structure.
 
 ---
 
-## 💡 Key Architectural Decisions
+## Key Architectural Decisions
 
 ### 1. Second-by-Second Event Loop
 - **Decision**: The simulation ticks at **1-second** granularity from `09:15:00` to `15:30:00`.
@@ -65,7 +66,7 @@ mft/
 
 ---
 
-## 📈 Strategy: Long Straddle with Strike Rolling
+## Strategy: Long Straddle with Strike Rolling
 
 **File**: `src2/straddle_strategy.py`
 
@@ -93,7 +94,7 @@ mft/
 
 ---
 
-## 📊 Performance Metrics (`src2/metrics.py`)
+## Performance Metrics (`src2/metrics.py`)
 
 After each run, the engine produces a summary with:
 
@@ -101,9 +102,7 @@ After each run, the engine produces a summary with:
 |---|---|
 | Net P&L | Final equity − initial capital |
 | Return on Capital % | Net P&L as a percentage of initial capital |
-| Max Drawdown (₹ & %) | Largest peak-to-trough decline |
-| Sharpe Ratio | Annualised risk-adjusted return (252 trading days) |
-| Sortino Ratio | Sharpe using only downside deviation |
+| Max Drawdown (₹ & %) | Largest peak to trough decline |
 | Win Rate % | % of trades with positive net P&L |
 | Profit Factor | Gross profit ÷ gross loss |
 | Avg Trade P&L | Mean net P&L per closed trade |

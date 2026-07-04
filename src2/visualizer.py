@@ -5,9 +5,7 @@ Visualization Utilities
 Generates a rich 3-panel dark-mode performance chart:
   Panel 1 : Intraday equity curve (MTM)
   Panel 2 : Drawdown percentage over time
-  Panel 3 : Per-trade net PnL bar chart (green = win, red = loss)
-
-Auto-opens the saved image on macOS via `open`.
+  Panel 3 : Per-trade net PnL bar chart (green = win, red = loss).
 """
 
 import os
