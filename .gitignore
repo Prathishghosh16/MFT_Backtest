@@ -1,0 +1,7 @@
+# Ignore specific data and CLI directories
+allData/
+Ignore/
+
+# Optional but highly recommended for Python projects:
+**/__pycache__/
+*.pyc
